@@ -1,0 +1,283 @@
+{
+  "opengym_plan": 1,
+  "name": "Vacation Home Workouts",
+  "unit": "kg",
+  "week": {},
+  "routines": [
+    {
+      "id": "v1",
+      "name": "Vacation A - Shoulders and Triceps",
+      "emoji": "dumbbell",
+      "prog": "off",
+      "ex": [
+        {
+          "id": "2921",
+          "sets": 4,
+          "mode": "reps",
+          "reps": 10,
+          "restSec": 90,
+          "note": "Cadera bien alta; baja la cabeza un poco por delante de las manos. Si no llegas a 6, dobla las rodillas.",
+          "subs": [
+            "4745",
+            "0426"
+          ],
+          "repsMin": 6,
+          "tempo": "3-1-1-0"
+        },
+        {
+          "id": "5667",
+          "sets": 2,
+          "mode": "reps",
+          "reps": 20,
+          "restSec": 60,
+          "note": "Sentado en el piso, espalda recta. Si se te redondea la espalda, dobla un poco las rodillas.",
+          "subs": [
+            "4745",
+            "4108"
+          ],
+          "repsMin": 15,
+          "weight": 4,
+          "dbLoad": "each",
+          "tempo": "3-0-1-1"
+        },
+        {
+          "id": "0334",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 20,
+          "restSec": 60,
+          "note": "Pausa arriba, a la altura del hombro, sin impulso.",
+          "subs": [
+            "0408",
+            "0437"
+          ],
+          "repsMin": 15,
+          "weight": 4,
+          "dbLoad": "each",
+          "tempo": "3-0-1-1",
+          "sg": "a",
+          "lastToFailure": true
+        },
+        {
+          "id": "0259",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 12,
+          "restSec": 60,
+          "note": "Codos pegados al cuerpo. Si no llegas a 6, hazlas de rodillas.",
+          "subs": [
+            "1174",
+            "2398"
+          ],
+          "repsMin": 6,
+          "tempo": "2-1-1-0",
+          "sg": "a"
+        },
+        {
+          "id": "2738",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 20,
+          "restSec": 60,
+          "note": "Brazos quietos; solo se mueven los codos. Baja las mancuernas a los lados de la cabeza, nunca sobre la cara.",
+          "subs": [
+            "4151",
+            "0333"
+          ],
+          "repsMin": 15,
+          "weight": 4,
+          "dbLoad": "each",
+          "tempo": "3-1-1-0",
+          "sg": "b",
+          "lastToFailure": true
+        },
+        {
+          "id": "0380",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 20,
+          "restSec": 60,
+          "note": "Espalda recta; abre los codos y pausa arriba.",
+          "subs": [
+            "0378",
+            "0383"
+          ],
+          "repsMin": 15,
+          "weight": 3,
+          "dbLoad": "each",
+          "tempo": "2-0-1-1",
+          "sg": "b",
+          "lastToFailure": true
+        },
+        {
+          "id": "5110",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 20,
+          "restSec": 60,
+          "note": "Cadera arriba; dobla y estira los codos. Para si te molesta el hombro o la muñeca.",
+          "subs": [
+            "0333",
+            "1174"
+          ],
+          "repsMin": 12,
+          "tempo": "2-1-1-1",
+          "sg": "c"
+        },
+        {
+          "id": "4191",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 25,
+          "restSec": 60,
+          "note": "Recorrido corto entre la cadera y el hombro, sin descansar abajo.",
+          "subs": [
+            "0408",
+            "0437"
+          ],
+          "repsMin": 20,
+          "weight": 2.5,
+          "dbLoad": "each",
+          "sg": "c",
+          "lastToFailure": true
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "name": "Vacation B - Back and Biceps",
+      "emoji": "dumbbell",
+      "prog": "off",
+      "ex": [
+        {
+          "id": "0293",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 20,
+          "restSec": 60,
+          "note": "Espalda recta y torso casi paralelo al piso. Aprieta la espalda 2 segundos arriba.",
+          "subs": [
+            "4837",
+            "1329"
+          ],
+          "repsMin": 15,
+          "weight": 4,
+          "dbLoad": "each",
+          "tempo": "2-0-1-2"
+        },
+        {
+          "id": "3799",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 20,
+          "restSec": 60,
+          "note": "Palmas al frente; lleva los codos hacia la cadera.",
+          "subs": [
+            "4837",
+            "1329"
+          ],
+          "repsMin": 15,
+          "weight": 4,
+          "dbLoad": "each",
+          "tempo": "2-0-1-2",
+          "sg": "a"
+        },
+        {
+          "id": "4939",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 15,
+          "restSec": 45,
+          "note": "Boca abajo; lleva los codos a las costillas y aprieta. Mira al piso.",
+          "subs": [
+            "5049",
+            "5042"
+          ],
+          "repsMin": 12,
+          "tempo": "1-0-1-2",
+          "sg": "a"
+        },
+        {
+          "id": "4318",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 20,
+          "restSec": 60,
+          "note": "Usa las 2 mancuernas, una en cada mano. Costillas abajo; no arquees la espalda.",
+          "subs": [
+            "4837",
+            "3799"
+          ],
+          "repsMin": 15,
+          "weight": 4,
+          "dbLoad": "each",
+          "tempo": "3-1-1-0"
+        },
+        {
+          "id": "5469",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 21,
+          "restSec": 60,
+          "note": "7 repeticiones de abajo a la mitad, 7 de la mitad a arriba y 7 completas.",
+          "subs": [
+            "0294",
+            "6757"
+          ],
+          "weight": 3,
+          "dbLoad": "each",
+          "sg": "b"
+        },
+        {
+          "id": "5044",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 15,
+          "restSec": 45,
+          "note": "Boca abajo y sin peso; pasa de W a Y sin apoyar los brazos.",
+          "subs": [
+            "5042",
+            "6350"
+          ],
+          "repsMin": 12,
+          "sg": "b"
+        },
+        {
+          "id": "0313",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 20,
+          "restSec": 60,
+          "note": "Palmas enfrentadas y codos quietos; baja lento.",
+          "subs": [
+            "0298",
+            "0294"
+          ],
+          "repsMin": 15,
+          "weight": 4,
+          "dbLoad": "each",
+          "tempo": "3-0-1-1",
+          "lastToFailure": true
+        },
+        {
+          "id": "0439",
+          "sets": 3,
+          "mode": "reps",
+          "reps": 15,
+          "restSec": 60,
+          "note": "Sube con las palmas arriba, gira y baja en 4 segundos con las palmas abajo.",
+          "subs": [
+            "0294",
+            "0298"
+          ],
+          "repsMin": 10,
+          "weight": 4,
+          "dbLoad": "each",
+          "tempo": "4-0-1-0",
+          "lastToFailure": true
+        }
+      ]
+    }
+  ],
+  "customEx": []
+}
