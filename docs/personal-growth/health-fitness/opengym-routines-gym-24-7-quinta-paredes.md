@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
-title: OpenGym Routines
-sidebar_label: OpenGym Routines
+title: OpenGym Routines (Gym 24/7 Quinta Paredes)
+sidebar_label: OpenGym Routines Gym Quinta Paredes
 ---
 
 # 4-Day Muscle Gain
