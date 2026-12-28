@@ -1,0 +1,402 @@
+{
+  "opengym_plan": 1,
+  "name": "4-Day Muscle Gain",
+  "unit": "kg",
+  "week": {
+    "1": [
+      "r1"
+    ],
+    "2": [
+      "r2"
+    ],
+    "4": [
+      "r3"
+    ],
+    "5": [
+      "r4"
+    ]
+  },
+  "routines": [
+    {
+      "id": "r1",
+      "name": "Upper Body A - Chest Focus",
+      "emoji": "barbell",
+      "prog": "double",
+      "ex": [
+        {
+          "id": "0289",
+          "sets": 4,
+          "mode": "reps",
+          "repsMin": 6,
+          "reps": 10,
+          "restSec": 120,
+          "note": "Escápulas juntas y pies firmes; baja en 2 segundos.",
+          "subs": [
+            "0577",
+            "0314"
+          ]
+        },
+        {
+          "id": "2330",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 8,
+          "reps": 10,
+          "restSec": 120,
+          "note": "Lleva los codos hacia las costillas sin balancearte.",
+          "subs": [
+            "0017",
+            "7583"
+          ]
+        },
+        {
+          "id": "1299",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 8,
+          "reps": 10,
+          "restSec": 120,
+          "note": "Ajusta el asiento para empujar desde la parte alta del pecho.",
+          "subs": [
+            "0314",
+            "0577"
+          ]
+        },
+        {
+          "id": "0334",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 12,
+          "reps": 15,
+          "restSec": 60,
+          "note": "Sube hasta la altura del hombro, sin impulso.",
+          "subs": [
+            "0178",
+            "0584"
+          ],
+          "sg": "a"
+        },
+        {
+          "id": "0318",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 10,
+          "reps": 12,
+          "restSec": 60,
+          "note": "Codos quietos detrás del torso; estira completo abajo.",
+          "subs": [
+            "0868",
+            "0592"
+          ],
+          "sg": "a"
+        },
+        {
+          "id": "0200",
+          "sets": 4,
+          "mode": "reps",
+          "repsMin": 10,
+          "reps": 15,
+          "restSec": 60,
+          "note": "Codos pegados al cuerpo; separa la cuerda abajo.",
+          "subs": [
+            "0607",
+            "0351"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "Lower Body A - Quads and Shoulders",
+      "emoji": "legs",
+      "prog": "double",
+      "ex": [
+        {
+          "id": "0739",
+          "sets": 4,
+          "mode": "reps",
+          "repsMin": 8,
+          "reps": 10,
+          "restSec": 120,
+          "note": "Baja sin despegar la cadera del respaldo; no bloquees las rodillas.",
+          "subs": [
+            "2267",
+            "1760"
+          ]
+        },
+        {
+          "id": "0410",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 8,
+          "reps": 10,
+          "restSec": 120,
+          "note": "Repeticiones por lado. Baja recto y empuja con todo el pie de adelante.",
+          "subs": [
+            "1760",
+            "2267"
+          ]
+        },
+        {
+          "id": "0585",
+          "sets": 2,
+          "mode": "reps",
+          "repsMin": 12,
+          "reps": 15,
+          "restSec": 60,
+          "note": "Aprieta 1 segundo arriba y baja lento.",
+          "subs": [
+            "1760",
+            "2267"
+          ],
+          "sg": "a"
+        },
+        {
+          "id": "0586",
+          "sets": 2,
+          "mode": "reps",
+          "repsMin": 10,
+          "reps": 15,
+          "restSec": 60,
+          "note": "Cadera pegada al banco; baja lento.",
+          "subs": [
+            "0599",
+            "1459"
+          ],
+          "sg": "a"
+        },
+        {
+          "id": "0605",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 10,
+          "reps": 15,
+          "restSec": 60,
+          "note": "Estira completo abajo y pausa 1 segundo arriba.",
+          "subs": [
+            "1391",
+            "0417"
+          ]
+        },
+        {
+          "id": "0178",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 12,
+          "reps": 15,
+          "restSec": 60,
+          "note": "Sube con el codo, no con la mano; sin impulso.",
+          "subs": [
+            "0584",
+            "0334"
+          ],
+          "sg": "b"
+        },
+        {
+          "id": "0175",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 10,
+          "reps": 15,
+          "restSec": 60,
+          "note": "Enrolla el abdomen; no jales con los brazos.",
+          "subs": [
+            "1452",
+            "0472"
+          ],
+          "sg": "b"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "Upper Body B - Shoulders and Back Focus",
+      "emoji": "dumbbell",
+      "prog": "double",
+      "ex": [
+        {
+          "id": "0405",
+          "sets": 4,
+          "mode": "reps",
+          "repsMin": 6,
+          "reps": 10,
+          "restSec": 120,
+          "note": "Abdomen firme; no arquees la espalda baja.",
+          "subs": [
+            "0603",
+            "2137"
+          ]
+        },
+        {
+          "id": "0861",
+          "sets": 4,
+          "mode": "reps",
+          "repsMin": 8,
+          "reps": 10,
+          "restSec": 120,
+          "note": "Pecho arriba; junta las escápulas al final.",
+          "subs": [
+            "1350",
+            "0327"
+          ]
+        },
+        {
+          "id": "0577",
+          "sets": 2,
+          "mode": "reps",
+          "repsMin": 8,
+          "reps": 10,
+          "restSec": 120,
+          "note": "Escápulas atrás; no despegues la espalda.",
+          "subs": [
+            "0289",
+            "0314"
+          ]
+        },
+        {
+          "id": "7583",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 8,
+          "reps": 10,
+          "restSec": 120,
+          "note": "Baja al pecho y controla la subida.",
+          "subs": [
+            "0017",
+            "2330"
+          ]
+        },
+        {
+          "id": "0380",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 12,
+          "reps": 15,
+          "restSec": 60,
+          "note": "Torso inclinado y espalda recta; abre los codos hacia los lados.",
+          "subs": [
+            "0602",
+            "5656"
+          ],
+          "sg": "a"
+        },
+        {
+          "id": "0313",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 10,
+          "reps": 12,
+          "restSec": 60,
+          "note": "Palmas enfrentadas; codos quietos.",
+          "subs": [
+            "0165",
+            "0868"
+          ],
+          "sg": "a"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "name": "Lower Body B - Hamstrings and Arms",
+      "emoji": "arm",
+      "prog": "double",
+      "ex": [
+        {
+          "id": "1459",
+          "sets": 4,
+          "mode": "reps",
+          "repsMin": 8,
+          "reps": 10,
+          "restSec": 120,
+          "note": "Cadera atrás, espalda recta y mancuernas cerca de las piernas.",
+          "subs": [
+            "0196",
+            "0586"
+          ]
+        },
+        {
+          "id": "0599",
+          "sets": 2,
+          "mode": "reps",
+          "repsMin": 10,
+          "reps": 15,
+          "restSec": 75,
+          "note": "Aprieta atrás 1 segundo y regresa lento.",
+          "subs": [
+            "0586",
+            "0196"
+          ]
+        },
+        {
+          "id": "0227",
+          "sets": 2,
+          "mode": "reps",
+          "repsMin": 12,
+          "reps": 15,
+          "restSec": 60,
+          "note": "Codos un poco doblados; junta las manos frente al pecho.",
+          "subs": [
+            "0596",
+            "0179"
+          ]
+        },
+        {
+          "id": "0294",
+          "sets": 4,
+          "mode": "reps",
+          "repsMin": 10,
+          "reps": 12,
+          "restSec": 60,
+          "note": "Sin balancear el cuerpo; baja en 2 segundos.",
+          "subs": [
+            "0868",
+            "0592"
+          ],
+          "sg": "a"
+        },
+        {
+          "id": "2188",
+          "sets": 4,
+          "mode": "reps",
+          "repsMin": 10,
+          "reps": 15,
+          "restSec": 60,
+          "note": "Codos hacia arriba; baja detrás de la cabeza con control.",
+          "subs": [
+            "0194",
+            "0607"
+          ],
+          "sg": "a"
+        },
+        {
+          "id": "0594",
+          "sets": 3,
+          "mode": "reps",
+          "repsMin": 12,
+          "reps": 15,
+          "restSec": 60,
+          "note": "Estira completo abajo y pausa 1 segundo arriba.",
+          "subs": [
+            "0417",
+            "1391"
+          ]
+        },
+        {
+          "id": "0463",
+          "sets": 2,
+          "mode": "time",
+          "sec": 40,
+          "prog": "time",
+          "restSec": 60,
+          "note": "Aprieta abdomen y glúteos; no dejes caer la cadera.",
+          "subs": [
+            "0472",
+            "1452"
+          ]
+        }
+      ]
+    }
+  ],
+  "customEx": []
+}
