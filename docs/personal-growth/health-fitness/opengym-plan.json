@@ -32,8 +32,8 @@
           "restSec": 120,
           "note": "Escápulas juntas y pies firmes; baja en 2 segundos.",
           "subs": [
-            "0577",
-            "0314"
+            "0340",
+            "0662"
           ]
         },
         {
@@ -50,16 +50,16 @@
           ]
         },
         {
-          "id": "1299",
+          "id": "0314",
           "sets": 3,
           "mode": "reps",
           "repsMin": 8,
           "reps": 10,
           "restSec": 120,
-          "note": "Ajusta el asiento para empujar desde la parte alta del pecho.",
+          "note": "Banco a 30 grados; escápulas juntas y baja en 2 segundos.",
           "subs": [
-            "0314",
-            "0577"
+            "0321",
+            "0279"
           ]
         },
         {
@@ -166,16 +166,16 @@
           "sg": "a"
         },
         {
-          "id": "0605",
+          "id": "1391",
           "sets": 3,
           "mode": "reps",
           "repsMin": 10,
           "reps": 15,
           "restSec": 60,
-          "note": "Estira completo abajo y pausa 1 segundo arriba.",
+          "note": "Punta del pie en el borde de la plataforma; no bloquees las rodillas ni sueltes los seguros.",
           "subs": [
-            "1391",
-            "0417"
+            "0417",
+            "1373"
           ]
         },
         {
@@ -241,16 +241,16 @@
           ]
         },
         {
-          "id": "0577",
+          "id": "0251",
           "sets": 2,
           "mode": "reps",
-          "repsMin": 8,
+          "repsMin": 6,
           "reps": 10,
           "restSec": 120,
-          "note": "Escápulas atrás; no despegues la espalda.",
+          "note": "Inclina el torso adelante y baja solo hasta donde el hombro esté cómodo. Si no llegas a 6, usa la máquina asistida.",
           "subs": [
-            "0289",
-            "0314"
+            "0009",
+            "0662"
           ]
         },
         {
@@ -338,7 +338,7 @@
           "note": "Codos un poco doblados; junta las manos frente al pecho.",
           "subs": [
             "0596",
-            "0179"
+            "0308"
           ]
         },
         {
@@ -370,16 +370,16 @@
           "sg": "a"
         },
         {
-          "id": "0594",
+          "id": "1379",
           "sets": 3,
           "mode": "reps",
           "repsMin": 12,
           "reps": 15,
           "restSec": 60,
-          "note": "Estira completo abajo y pausa 1 segundo arriba.",
+          "note": "Mancuernas sobre las rodillas y punta del pie en un disco; pausa 1 segundo arriba.",
           "subs": [
-            "0417",
-            "1391"
+            "1391",
+            "0417"
           ]
         },
         {
